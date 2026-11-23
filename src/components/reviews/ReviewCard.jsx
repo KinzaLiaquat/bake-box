@@ -1,16 +1,17 @@
+
 import Avatar from './Avatar'
 import Rating from './Rating'
 
-function ReviewHira() {
+function ReviewCard({ name, comment }) {
   return (
     <div className="review">
       <Avatar />
       <div>
-        <strong>Hira M.</strong> <Rating />
-        <p>The nankhatai tasted just like my grandmother's.</p>
+        <strong>{name}</strong> <Rating />
+        <p>{comment}</p>
       </div>
     </div>
   )
 }
 
-export default ReviewHira
+export default ReviewCard
