@@ -1,4 +1,5 @@
 
+
 import ProductCard from './ProductCard'
 import { products } from '../../data/products.js'
 
@@ -13,6 +14,8 @@ function ProductSection() {
             key={product.id}
             name={product.name}
             price={product.price}
+            inStock={product.inStock}
+            left={product.left}
           />
         ))}
       </div>
@@ -21,4 +24,5 @@ function ProductSection() {
 }
 
 export default ProductSection
+
 
