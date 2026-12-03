@@ -6,6 +6,7 @@ import OrderInfo from './components/order/OrderInfo'
 import CartSummary from './components/order/CartSummary'
 import Footer from './components/layout/Footer'
 //import Broken from './Broken'
+import SpecialDessertSection from './components/special/SpecialDessertSection'
 
 function App() {
   return (
@@ -16,6 +17,7 @@ function App() {
       <OrderInfo />
       <CartSummary />
       <Footer />
+      <SpecialDessertSection />
     </div>
   )
 }
