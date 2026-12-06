@@ -9,6 +9,7 @@ import EventLab from './practice/EventLab';
 import WaterTracker from './practice/WaterTracker';
 import FAQ from './practice/FAQ';
 import StarRating from './practice/StarRating';
+import CakeBuilder from './practice/CakeBuilder';
 //import Broken from './Broken'
 import SpecialDessertSection from './components/special/SpecialDessertSection'
 
@@ -26,6 +27,7 @@ function App() {
       <WaterTracker />
       <FAQ />
       <StarRating />
+      <CakeBuilder />
     </div>
   )
 }
