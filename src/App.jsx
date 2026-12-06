@@ -7,6 +7,8 @@ import CartSummary from './components/order/CartSummary'
 import Footer from './components/layout/Footer'
 import EventLab from './practice/EventLab';
 import WaterTracker from './practice/WaterTracker';
+import FAQ from './practice/FAQ';
+import StarRating from './practice/StarRating';
 //import Broken from './Broken'
 import SpecialDessertSection from './components/special/SpecialDessertSection'
 
@@ -22,6 +24,8 @@ function App() {
       <SpecialDessertSection />
       <EventLab />
       <WaterTracker />
+      <FAQ />
+      <StarRating />
     </div>
   )
 }
