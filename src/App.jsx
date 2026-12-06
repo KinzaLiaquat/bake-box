@@ -10,6 +10,7 @@ import WaterTracker from './practice/WaterTracker';
 import FAQ from './practice/FAQ';
 import StarRating from './practice/StarRating';
 import CakeBuilder from './practice/CakeBuilder';
+import CartBadge from './practice/CartBadge';
 //import Broken from './Broken'
 import SpecialDessertSection from './components/special/SpecialDessertSection'
 
@@ -28,6 +29,8 @@ function App() {
       <FAQ />
       <StarRating />
       <CakeBuilder />
+      <CartBadge />
+      <useState />
     </div>
   )
 }
