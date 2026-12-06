@@ -6,6 +6,7 @@ import OrderInfo from './components/order/OrderInfo'
 import CartSummary from './components/order/CartSummary'
 import Footer from './components/layout/Footer'
 import EventLab from './practice/EventLab';
+import WaterTracker from './practice/WaterTracker';
 //import Broken from './Broken'
 import SpecialDessertSection from './components/special/SpecialDessertSection'
 
@@ -20,6 +21,7 @@ function App() {
       <Footer />
       <SpecialDessertSection />
       <EventLab />
+      <WaterTracker />
     </div>
   )
 }
