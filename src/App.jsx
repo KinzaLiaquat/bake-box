@@ -11,6 +11,7 @@ import FAQ from './practice/FAQ';
 import StarRating from './practice/StarRating';
 import CakeBuilder from './practice/CakeBuilder';
 import CartBadge from './practice/CartBadge';
+import StudyPlanner from './practice/StudyPlanner';
 //import Broken from './Broken'
 import SpecialDessertSection from './components/special/SpecialDessertSection'
 
@@ -31,6 +32,7 @@ function App() {
       <CakeBuilder />
       <CartBadge />
       <useState />
+      <StudyPlanner />
     </div>
   )
 }
