@@ -5,6 +5,7 @@ import ReviewSection from './components/reviews/ReviewSection'
 import OrderInfo from './components/order/OrderInfo'
 import CartSummary from './components/order/CartSummary'
 import Footer from './components/layout/Footer'
+import EventLab from './practice/EventLab';
 //import Broken from './Broken'
 import SpecialDessertSection from './components/special/SpecialDessertSection'
 
@@ -18,6 +19,7 @@ function App() {
       <CartSummary />
       <Footer />
       <SpecialDessertSection />
+      <EventLab />
     </div>
   )
 }
