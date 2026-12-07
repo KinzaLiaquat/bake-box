@@ -1,9 +1,6 @@
+import ProductCard from "./ProductCard";
 
-
-import ProductCard from './ProductCard'
-import { products } from '../../data/products.js'
-
-function ProductSection() {
+function ProductSection({ products, cartIds, toggleCart }) {
   return (
     <section className="product-section">
       <h2>Fresh from the oven</h2>
@@ -16,13 +13,14 @@ function ProductSection() {
             price={product.price}
             inStock={product.inStock}
             left={product.left}
+            isInCart={cartIds.includes(product.id)}
+            onToggleCart={() => toggleCart(product.id)}
           />
         ))}
       </div>
     </section>
-  )
+  );
 }
 
-export default ProductSection
-
+export default ProductSection;
 

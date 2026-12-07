@@ -1,13 +1,10 @@
-import Logo from './Logo'
-import NavLinks from './NavLinks'
-
-function ShopHeader() {
+function ShopHeader({ cartCount = 0 }) {
   return (
-    <header className="shop-header">
-      <Logo />
-      <NavLinks />
+    <header>
+      <h1>Bake Box</h1>
+      <p>Cart ({cartCount})</p>
     </header>
-  )
+  );
 }
 
-export default ShopHeader
+export default ShopHeader;
