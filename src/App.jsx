@@ -33,6 +33,15 @@ function App() {
     })
   }
 
+  const cartProducts = products.filter((product) =>
+    cartIds.includes(product.id)
+  )
+
+  const total = cartProducts.reduce(
+    (sum, product) => sum + product.price,
+    0
+  )
+
   return (
     <div>
       <ShopHeader cartCount={cartIds.length} />
@@ -43,9 +52,13 @@ function App() {
         toggleCart={toggleCart}
       />
 
+      <CartSummary
+        cartProducts={cartProducts}
+        total={total}
+      />
+
       <ReviewSection />
       <OrderInfo />
-      <CartSummary />
       <Footer />
 
       <SpecialDessertSection />
@@ -62,4 +75,5 @@ function App() {
 }
 
 export default App
+
 
