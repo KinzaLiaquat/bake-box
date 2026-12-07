@@ -1,6 +1,8 @@
 
 import { useState } from 'react'
 
+import { products } from './data/products.js'
+
 import ShopHeader from './components/layout/ShopHeader'
 import ProductSection from './components/products/ProductSection'
 import ReviewSection from './components/reviews/ReviewSection'
@@ -19,11 +21,8 @@ import StudyPlanner from './practice/StudyPlanner'
 import SpecialDessertSection from './components/special/SpecialDessertSection'
 
 function App() {
-
-  // TASK 1: Cart state
   const [cartIds, setCartIds] = useState([])
 
-  // TASK 1: Toggle cart function
   function toggleCart(id) {
     setCartIds((currentIds) => {
       if (currentIds.includes(id)) {
@@ -36,9 +35,10 @@ function App() {
 
   return (
     <div>
-      <ShopHeader />
+      <ShopHeader cartCount={cartIds.length} />
 
       <ProductSection
+        products={products}
         cartIds={cartIds}
         toggleCart={toggleCart}
       />
@@ -62,3 +62,4 @@ function App() {
 }
 
 export default App
+
