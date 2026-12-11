@@ -19,6 +19,8 @@ import CartBadge from './practice/CartBadge'
 import StudyPlanner from './practice/StudyPlanner'
 import EffectLab from "./practice/EffectLab";
 import TabTitle from "./practice/TabTitle";
+import BakeTimer from "./practice/BakeTimer";
+import NoteBox from "./practice/NoteBox";
 
 import SpecialDessertSection from './components/special/SpecialDessertSection'
 
@@ -74,6 +76,8 @@ function App() {
       <StudyPlanner />
       <EffectLab />
       <TabTitle />
+      <BakeTimer />
+      <NoteBox />
     </div>
   )
 }
