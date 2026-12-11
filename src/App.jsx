@@ -17,6 +17,7 @@ import StarRating from './practice/StarRating'
 import CakeBuilder from './practice/CakeBuilder'
 import CartBadge from './practice/CartBadge'
 import StudyPlanner from './practice/StudyPlanner'
+import EffectLab from "./practice/EffectLab";
 
 import SpecialDessertSection from './components/special/SpecialDessertSection'
 
@@ -70,6 +71,7 @@ function App() {
       <CakeBuilder />
       <CartBadge />
       <StudyPlanner />
+      <EffectLab />
     </div>
   )
 }
