@@ -1,14 +1,14 @@
 
-import { useState } from "react";
 import ProductCard from "./ProductCard";
 
-function ProductSection({ products = [], cartIds = [], toggleCart }) {
-  const [search, setSearch] = useState("");
-
-  const filteredProducts = products.filter((product) =>
-    product.name.toLowerCase().includes(search.toLowerCase())
-  );
-
+function ProductSection({
+  products = [],
+  cartIds = [],
+  toggleCart,
+  search,
+  setSearch,
+  loading,
+}) {
   return (
     <section className="product-section">
       <h2>Fresh from the oven</h2>
@@ -21,14 +21,17 @@ function ProductSection({ products = [], cartIds = [], toggleCart }) {
         onChange={(e) => setSearch(e.target.value)}
       />
 
-      {/* Showing x of y */}
+      {/* Searching message */}
+      {loading && <p>Searching...</p>}
+
+      {/* Product count */}
       <p>
-        Showing {filteredProducts.length} of {products.length} products
+        Showing {products.length} products
       </p>
 
       <div className="cards">
-        {filteredProducts.length > 0 ? (
-          filteredProducts.map((product) => (
+        {products.length > 0 ? (
+          products.map((product) => (
             <ProductCard
               key={product.id}
               name={product.name}
@@ -40,7 +43,7 @@ function ProductSection({ products = [], cartIds = [], toggleCart }) {
             />
           ))
         ) : (
-          <p>No products match</p>
+          !loading && <p>No products match "{search}"</p>
         )}
       </div>
     </section>
