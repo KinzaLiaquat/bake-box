@@ -19,6 +19,7 @@ import EffectLab from './practice/EffectLab';
 import BakeTimer from './practice/BakeTimer';
 import NoteBox from './practice/NoteBox';
 import CourseFinder from "./practice/CourseFinder";
+import ReadingList from './practice/ReadingList';
 
 import SpecialDessertSection from './components/special/SpecialDessertSection';
 
@@ -149,6 +150,7 @@ function App() {
       <BakeTimer />
       <NoteBox />
       <CourseFinder />
+      <ReadingList />
     </div>
   );
 }
